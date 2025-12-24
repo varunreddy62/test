@@ -1,0 +1,128 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Updated theme to match corporate design with ivory background, gold accents, and navy text */
+:root {
+  --background: #f8f6f1;
+  --foreground: #1b2533;
+  --card: #ffffff;
+  --card-foreground: #1b2533;
+  --card-subtle: #d8d2c6;
+  --popover: #ffffff;
+  --popover-foreground: #1b2533;
+  --primary: #c5a267;
+  --primary-foreground: #ffffff;
+  --secondary: #d8d2c6;
+  --secondary-foreground: #1b2533;
+  --muted: #e8e5de;
+  --muted-foreground: #6b7280;
+  --accent: #c5a267;
+  --accent-foreground: #ffffff;
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: #ffffff;
+  --border: #d8d2c6;
+  --input: #ffffff;
+  --ring: #c5a267;
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 0.5rem;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #1b2533;
+  --sidebar-primary: #c5a267;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #d8d2c6;
+  --sidebar-accent-foreground: #1b2533;
+  --sidebar-border: #d8d2c6;
+  --sidebar-ring: #c5a267;
+}
+
+.dark {
+  --background: #1b2533;
+  --foreground: #f8f6f1;
+  --card: #2a3441;
+  --card-foreground: #f8f6f1;
+  --popover: #2a3441;
+  --popover-foreground: #f8f6f1;
+  --primary: #c5a267;
+  --primary-foreground: #1b2533;
+  --secondary: #3a4451;
+  --secondary-foreground: #f8f6f1;
+  --muted: #3a4451;
+  --muted-foreground: #9ca3af;
+  --accent: #c5a267;
+  --accent-foreground: #1b2533;
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: #f8f6f1;
+  --border: #3a4451;
+  --input: #2a3441;
+  --ring: #c5a267;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: #2a3441;
+  --sidebar-foreground: #f8f6f1;
+  --sidebar-primary: #c5a267;
+  --sidebar-primary-foreground: #1b2533;
+  --sidebar-accent: #3a4451;
+  --sidebar-accent-foreground: #f8f6f1;
+  --sidebar-border: #3a4451;
+  --sidebar-ring: #c5a267;
+}
+
+@theme inline {
+  --font-sans: "Geist", "Geist Fallback";
+  --font-mono: "Geist Mono", "Geist Mono Fallback";
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-card-subtle: var(--card-subtle);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
